@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">TapLight</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Studio Screen -->
+    <string name="studio_subtitle">DESK KNOCK BEACON</string>
+    <string name="torch_on_label">Torch Active</string>
+    <string name="torch_off_label">Torch Standby</string>
+    <string name="torch_tap_hint_on">Double knock desk or tap beacon to turn off</string>
+    <string name="torch_tap_hint_off">Place flat on desk and knock twice to light up</string>
+    <string name="torch_unavailable">Camera flash unavailable on this device</string>
+
+    <!-- Posture & Status -->
+    <string name="posture_flat_up">Ready · Flat Face-Up</string>
+    <string name="posture_flat_down">Ready · Flat Face-Down</string>
+    <string name="posture_tilted">Paused · Phone Tilted / Held</string>
+    <string name="posture_unknown">Standby · Waiting for Sensor</string>
+    <string name="posture_face_down_disabled">Paused · Face-Down Disabled</string>
+
+    <!-- Background Guard Card -->
+    <string name="bg_guard_title">Background Knock Guard</string>
+    <string name="bg_guard_desc_on">Low-power FIFO batched listener active with screen off</string>
+    <string name="bg_guard_desc_off">Enable to detect desk knocks even when screen is off</string>
+    <string name="permission_notif_needed">Notification permission required for background service</string>
+    <string name="permission_grant_action">Allow</string>
+
+    <!-- Seismograph & Stats -->
+    <string name="seismograph_title">Live Z-Axis Impulse</string>
+    <string name="seismograph_threshold_format">Threshold: %.2f m/s²</string>
+    <string name="session_knocks_label">Double Knocks</string>
+    <string name="sensitivity_quick_label">Sensitivity</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Calibration &amp; Power</string>
+    <string name="settings_subtitle">Tune impact threshold and battery behavior</string>
+    <string name="sensitivity_card_title">Knock Sensitivity</string>
+    <string name="sensitivity_firm">Firm Knock</string>
+    <string name="sensitivity_balanced">Balanced</string>
+    <string name="sensitivity_light">Light Tap</string>
+    <string name="calibration_test_title">Live Desk Test Pad</string>
+    <string name="calibration_test_desc">Rest phone on your desk and knock twice to test your threshold in real time.</string>
+    <string name="calibration_test_hit">Double Knock Detected!</string>
+    <string name="calibration_test_waiting">Listening on desk surface…</string>
+
+    <string name="haptic_toggle_title">Haptic Confirmation</string>
+    <string name="haptic_toggle_desc">Vibrate briefly when a double knock toggles the flashlight</string>
+    <string name="facedown_toggle_title">Detect While Face-Down</string>
+    <string name="facedown_toggle_desc">Keep desk knock detection active when screen faces the table</string>
+    <string name="low_power_info_title">Low-Power Architecture</string>
+    <string name="low_power_info_desc">Uses hardware accelerometer batching and automatically pauses DSP evaluation whenever the phone is picked up or carried in a pocket.</string>
+    <string name="battery_settings_button">Device Battery Settings</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Desk Knock Guard</string>
+    <string name="notif_channel_desc">Keeps low-power desk knock detection active when the screen is off</string>
+    <string name="notif_title_armed">TapLight Listening on Desk</string>
+    <string name="notif_title_tilted">TapLight Paused (Tilted)</string>
+    <string name="notif_body_torch_on">Flashlight is ON · Double knock to turn off</string>
+    <string name="notif_body_torch_off">Double knock desk to toggle flashlight</string>
+    <string name="notif_action_toggle_on">Turn Light On</string>
+    <string name="notif_action_toggle_off">Turn Light Off</string>
+    <string name="notif_action_stop">Pause Guard</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_torch_beacon">Toggle flashlight</string>
+    <string name="cd_nav_studio">Studio screen</string>
+    <string name="cd_nav_settings">Settings screen</string>
+    <string name="cd_posture_icon">Phone surface posture indicator</string>
+    <string name="cd_sensitivity_icon">Knock sensitivity icon</string>
+    <string name="cd_haptic_icon">Haptic feedback icon</string>
+    <string name="cd_facedown_icon">Face-down detection icon</string>
+    <string name="cd_power_icon">Low-power architecture icon</string>
+</resources>

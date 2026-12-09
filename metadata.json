@@ -1,0 +1,6 @@
+{
+  "name": "TapLight",
+  "description": "Low-power double-knock desk flashlight with flat-surface posture gating and adjustable sensitivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
